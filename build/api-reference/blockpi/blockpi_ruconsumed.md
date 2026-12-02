@@ -12,6 +12,8 @@ description: >-
 
 **days --** "1", "3", or"7"
 
+**network** -- Narrow the query scope to a specific network.
+
 #### **Returns:**
 
 **cost --** the consumed RUs within the time period for corresponding endpoint.
@@ -29,6 +31,11 @@ curl  https://api.blockpi.io/openapi/v1/rpc -X POST -H "Content-Type: applicatio
         {
             "apiKey": "0fea34a6584b71e1df7794c4b2b405a3dddeea8a",
             "days": "3" 
+            // "network": "arbitrum"  //option
+        }
+    ],
+    "id": 1
+}'
         }
     ],
     "id": 1
