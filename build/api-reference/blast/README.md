@@ -2,6 +2,7 @@
 description: >-
   This page serves as a Blast API documentation index and lists the available
   JSON-RPC methods.
+hidden: true
 ---
 
 # Blast
