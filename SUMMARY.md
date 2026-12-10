@@ -2297,7 +2297,7 @@
   * [EVM RU table](pricing/request-unit-ru/evm-ru-table.md)
   * [Aptos/Movement RU table](pricing/request-unit-ru/aptos-movement-ru-table.md)
   * [Bitcoin RU table](pricing/request-unit-ru/aptos-movement-ru-table-1.md)
-  * [Cosmos/Zetachain RU table](pricing/request-unit-ru/cosmos-zetachain-ru-table.md)
+  * [Cosmos RU table](pricing/request-unit-ru/cosmos-zetachain-ru-table.md)
   * [Near RU table](pricing/request-unit-ru/near-ru-table.md)
   * [Ton RU table](pricing/request-unit-ru/ton-ru-table.md)
   * [Starknet RU table](pricing/request-unit-ru/starknet-ru-table.md)

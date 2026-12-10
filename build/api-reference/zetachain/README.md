@@ -2,6 +2,7 @@
 description: >-
   This page serves as a Zetachain API documentation index and lists the
   available API methods.
+hidden: true
 ---
 
 # ZetaChain

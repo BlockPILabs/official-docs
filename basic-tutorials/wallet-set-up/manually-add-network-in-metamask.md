@@ -456,10 +456,6 @@ BlockPI Ethereum Mainnet will be on the network list. When you switch to this ne
 **Block Explorer**: [https://www.okx.com/web3/explorer/xlayer](https://www.okx.com/web3/explorer/xlayer)
 {% endtab %}
 
-{% tab title="Zetachain" %}
-<table><thead><tr><th width="538">Specs</th><th>Networks</th></tr></thead><tbody><tr><td><p><strong>Network Name</strong>: BlockPI Zetachain mainnet</p><p><strong>Chain ID</strong>: 7000</p><p><strong>New RPC URL</strong>: https://zetachain-evm.blockpi.network/v1/rpc/&#x3C;your key></p><p><strong>Currency symbol</strong>: ZETA</p><p><strong>Block Explorer</strong>: <a href="https://explorer.zetachain.com/">https://explorer.zetachain.com/</a></p></td><td>Mainnet</td></tr><tr><td><p><strong>Network Name</strong>: BlockPI Zetachain Testnet</p><p><strong>Chain ID</strong>: 7001</p><p><strong>New RPC URL</strong>: https://zetachain-athens-evm.blockpi.network/v1/rpc/&#x3C;your key></p><p><strong>Currency symbol</strong>: aZETA</p><p><strong>Block Explorer</strong>: <a href="https://explorer.zetachain.com/">https://explorer.zetachain.com/</a></p></td><td>Athens</td></tr><tr><td></td><td></td></tr></tbody></table>
-{% endtab %}
-
 {% tab title="zkSync Era" %}
 <table><thead><tr><th width="536">Specs</th><th>Network</th></tr></thead><tbody><tr><td><p><strong>Network Name</strong>: BlockPI zkSync Era Mainnet</p><p><strong>Chain ID</strong>: 324</p><p><strong>New RPC URL</strong>: https://zksync-era.blockpi.network/v1/rpc/&#x3C;your key></p><p><strong>Currency symbo</strong>l: ETH</p><p><strong>Block Explorer</strong>: <a href="https://goerli.explorer.zksync.io">https://goerli.explorer.zksync.io</a></p></td><td>Mainnet</td></tr><tr><td><strong>Network Name</strong>: BlockPI zkSync Era Sepolia<br><strong>Chain ID</strong>: 300<br><strong>New RPC URL</strong>: https://zksync-era-sepolia.blockpi.network/v1/rpc/&#x3C;your key><br><strong>Currency symbo</strong>l: ETH<br><strong>Block Explorer</strong>: <a href="https://sepolia.explorer.zksync.io/">https://sepolia.explorer.zksync.io/</a></td><td>Sepolia</td></tr></tbody></table>
 {% endtab %}
